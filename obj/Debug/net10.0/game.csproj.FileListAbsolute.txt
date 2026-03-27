@@ -1,0 +1,14 @@
+/Users/user/projects/game/bin/Debug/net10.0/game
+/Users/user/projects/game/bin/Debug/net10.0/game.deps.json
+/Users/user/projects/game/bin/Debug/net10.0/game.runtimeconfig.json
+/Users/user/projects/game/bin/Debug/net10.0/game.dll
+/Users/user/projects/game/bin/Debug/net10.0/game.pdb
+/Users/user/projects/game/obj/Debug/net10.0/game.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/projects/game/obj/Debug/net10.0/game.AssemblyInfoInputs.cache
+/Users/user/projects/game/obj/Debug/net10.0/game.AssemblyInfo.cs
+/Users/user/projects/game/obj/Debug/net10.0/game.csproj.CoreCompileInputs.cache
+/Users/user/projects/game/obj/Debug/net10.0/game.dll
+/Users/user/projects/game/obj/Debug/net10.0/refint/game.dll
+/Users/user/projects/game/obj/Debug/net10.0/game.pdb
+/Users/user/projects/game/obj/Debug/net10.0/game.genruntimeconfig.cache
+/Users/user/projects/game/obj/Debug/net10.0/ref/game.dll
